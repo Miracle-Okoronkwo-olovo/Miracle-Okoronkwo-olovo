@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Miracle 👋
 
-<!--
-**Miracle-Okoronkwo-olovo/Miracle-Okoronkwo-olovo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **software engineer** based in Hampshire, UK 🇬🇧
 
-Here are some ideas to get you started:
+I finished a **BTEC Level 3 Extended Diploma in IT (DDD)** in 2026 and I'm now teaching myself software engineering while working as a **shift manager**, where I run shifts and lead a team.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently learning
+- **Harvard CS50x**: computer science fundamentals (C, Python, SQL, web)
+- **Full-stack JavaScript** (next up: Full Stack Open)
+- Git and GitHub, committing every day
+
+## 🔨 Currently building
+- **Bible memorisation app**: an app to help people memorise Bible verses *(in progress)*
+
+## 🎯 Goal
+Landing a **software engineering degree apprenticeship** for 2027.
+
+## 📫 Get in touch
+- Email: miracleemmanuel0117@gmail.com
